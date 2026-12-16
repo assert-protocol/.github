@@ -1,0 +1,3 @@
+ASSERT Protocol | .github
+
+All rights reserved in the organization profile, original publications, branding, logos and artwork. See TRADEMARKS.md. This notice does not limit rights granted under MIT for separately distributed developer tools.
